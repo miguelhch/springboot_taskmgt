@@ -3,6 +3,11 @@
 
 # Log file
 *.log
+.DS_Store
+.idea
+target
+.gitattributes
+.mvn
 
 # BlueJ files
 *.ctxt
